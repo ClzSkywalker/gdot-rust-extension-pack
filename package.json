@@ -1,0 +1,29 @@
+{
+  "name": "gdot-rust-extension-pack",
+  "displayName": "Gdot-Rust Extension Pack",
+  "description": "An extension pack for Rust and Godot development, bundling essential tools for a seamless workflow",
+  "version": "0.0.1",
+  "publisher": "skyrust",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Extension Packs"
+  ],
+  "extensionPack": [
+    "vadimcn.vscode-lldb",
+    "fill-labs.dependi",
+    "tamasfe.even-better-toml",
+    "swellaby.vscode-rust-test-adapter",
+    "rust-lang.rust-analyzer",
+    "geequlim.godot-tools",
+    "pkief.material-icon-theme",
+    "zhuangtongfa.material-theme"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ClzSkywalker/gdot-rust-extension-pack"
+  },
+  "icon": "extension/icon.png",
+  "license": "MIT"
+}
